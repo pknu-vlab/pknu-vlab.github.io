@@ -23,6 +23,12 @@
         </p>
       {% endif %}
 
+      {% if project.website %}
+        <p class="person-link">
+          <a href="{{ project.website | escape }}">Personal Website</a>
+        </p>
+      {% endif %}
+
       {% if project.research %}
         <p class="person-research">
           <strong>Research interests:</strong> {{ project.research }}
