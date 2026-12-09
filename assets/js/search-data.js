@@ -111,6 +111,11 @@ ninja.data = [{
           description: "",
           section: "People",handler: () => {
               window.location.href = "/people/hoju/";
+            },},{id: "people-jae-ho-kim-김재호",
+          title: 'Jae-Ho Kim (김재호)',
+          description: "",
+          section: "People",handler: () => {
+              window.location.href = "/people/jae-ho/";
             },},{id: "people-ji-young-kim-김지영",
           title: 'Ji-young Kim (김지영)',
           description: "",
@@ -136,16 +141,26 @@ ninja.data = [{
           description: "",
           section: "People",handler: () => {
               window.location.href = "/people/professor/";
+            },},{id: "people-seo-yeon-park-박서연",
+          title: 'Seo-Yeon Park (박서연)',
+          description: "",
+          section: "People",handler: () => {
+              window.location.href = "/people/seo-yeon1/";
             },},{id: "people-seo-yeon-jung-정서연",
           title: 'Seo-yeon Jung (정서연)',
           description: "",
           section: "People",handler: () => {
-              window.location.href = "/people/seo-yeon/";
+              window.location.href = "/people/seo-yeon2/";
             },},{id: "people-seong-yeol-kim-김성열",
           title: 'Seong-Yeol Kim (김성열)',
           description: "",
           section: "People",handler: () => {
               window.location.href = "/people/seongyeol/";
+            },},{id: "people-ye-jun-park-박예준",
+          title: 'Ye-Jun Park (박예준)',
+          description: "",
+          section: "People",handler: () => {
+              window.location.href = "/people/ye-jun/";
             },},{
         id: 'social-email',
         title: 'email',
